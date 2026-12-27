@@ -39,6 +39,10 @@
     # Password is set once with `passwd void` after install, never stored in git.
   };
 
+  # /etc/nixos -> the git clone, so plain `sudo nixos-rebuild switch` finds
+  # the flake (and picks nixosConfigurations.maya by hostname).
+  systemd.tmpfiles.rules = [ "L+ /etc/nixos - - - - /home/void/nixos-server" ];
+
   nix.settings = {
     experimental-features = [ "nix-command" "flakes" ];
     trusted-users = [ "root" "@wheel" ];
