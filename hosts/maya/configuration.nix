@@ -9,6 +9,7 @@
     ../../modules/ssh.nix
     ../../modules/network.nix
     ../../modules/kvm.nix
+    ../../modules/tailscale.nix
   ];
 
   nixpkgs.hostPlatform = "x86_64-linux";
