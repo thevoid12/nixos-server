@@ -9,5 +9,6 @@
     rustfmt
     clippy
     gcc
+    go
   ];
 }
